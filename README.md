@@ -2,6 +2,8 @@
 
 **It marks the sentences that sound like AI. You decide what stays. By [Joanna Winter](https://joanna-winter.com).**
 
+A prompt you copy into ChatGPT, Claude or the AI you use, together with your chapter.
+
 Most tools against AI slop find a pattern and rewrite the sentence. In a novel, that can change a character or the author voice. The AI Slop Finder only marks. It quotes the sentence, names the pattern and asks you a question about your story. Nothing is rewritten unless you ask for it.
 
 ## Who it's for
@@ -9,6 +11,10 @@ Most tools against AI slop find a pattern and rewrite the sentence. In a novel, 
 **Novel writers.** It's made for scenes, chapters, dialogue and plot. It isn't meant for emails, blog posts or essays.
 
 **It saves you time when you edit.** You don't have to hunt through every chapter for the same habits, because you get a list of them with every chapter.
+
+## Why a novel needs its own prompt
+
+In a novel, a repeated word, an exaggeration or a lie about a feeling can belong to a character. A prompt for general writing may remove it like any other pattern. Some patterns also sit in the plot instead of the sentences, and a prompt for general writing isn't made to look for them.
 
 ## What it looks like
 
@@ -27,15 +33,42 @@ What you get back:
 
 Any of these can stay. If the heroine is lying to herself, for example, number 2 may be exactly right. The AI doesn't know that, so the decision is yours.
 
-## What it marks
+## What it finds
 
-- **Rhythm:** same opening, threes, choppy sentences, even paragraphs, pet words
-- **Imagery:** comparisons nobody can picture, piled-up imagery, pseudo-specificity ("His silence had the exact weight of a Tuesday")
-- **Meaning:** the feeling named twice, the lesson at the end, the point made again, not this but that, the explained joke
-- **Dialogue and bodies:** AI ping pong, bodies acting alone
-- **Story:** the fight settled by a fact, convenient weather, a turning point only one of them pays for, the problem solved on arrival, calm explainers
+**Rhythm**
 
-The story marks cover patterns in the plot, for example a storm that forces two characters to stay together when neither of them has decided to.
+- Three or more sentences in a row with the same opening
+- Lists of three that keep coming back
+- Runs of choppy sentences
+- Paragraphs of the same length
+- Pet words, numbers and phrases
+
+**Imagery**
+
+- Comparisons nobody can picture
+- Several images piled up for one thing
+- Pseudo-specificity: details that sound precise but show nothing
+
+**Meaning**
+
+- A feeling that is shown and then named
+- A lesson at the end of a scene or paragraph
+- A point that is made again in other words
+- One feeling denied to announce another: "It wasn't fear. It was recognition."
+- A joke that gets explained
+
+**Dialogue and bodies**
+
+- AI ping pong: characters who throw each other's words back
+- Eyes, hands and hearts that act on their own
+
+**Story**
+
+- A fight that ends because somebody produces a fact
+- A storm or a coincidence in place of a character's decision
+- A turning point that costs only one of the two something
+- A problem that is solved in the scene where it appears
+- People who calmly explain their feelings in a crisis
 
 None of these patterns is a mistake in itself. Writers use all of them on purpose. The marks show you where to check whether you chose the pattern.
 
