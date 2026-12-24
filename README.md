@@ -74,7 +74,7 @@ None of these patterns is a mistake in itself. Writers use all of them on purpos
 
 ## The keep list
 
-This is why it gets better the longer you use it.
+It gets better the longer you use it. An AI needs context to judge a sentence in a novel, and your keep list gives it that context: which habits belong to which character, and why. The list grows with every chapter, so fewer of your own choices get marked.
 
 When you keep a sentence, The AI Slop Finder asks one more question: just here, or always? "Just here" keeps the sentence and nothing else. "Always" means the habit is part of how your character talks or tells the story, so it goes on a short list with your reason:
 
