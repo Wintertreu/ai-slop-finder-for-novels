@@ -14,7 +14,7 @@ Most tools against AI slop find a pattern and rewrite the sentence. In a novel, 
 
 ## Why a novel needs its own prompt
 
-In a novel, a repeated word, an exaggeration or a lie about a feeling can belong to a character. A prompt for general writing may remove it like any other pattern. Some patterns also sit in the plot instead of the sentences, and a prompt for general writing isn't made to look for them.
+In a novel, a repeated word or an exaggeration can belong to a character. A prompt for general writing may remove it like any other pattern. Some patterns also sit in the plot instead of the sentences, and a prompt for general writing isn't made to look for them.
 
 ## What it looks like
 
