@@ -79,8 +79,8 @@ It gets better the longer you use it. An AI needs context to judge a sentence in
 When you keep a sentence, The AI Slop Finder asks one more question: just here, or always? "Just here" keeps the sentence and nothing else. "Always" means the habit is part of how your character talks or tells the story, so it goes on a short list with your reason:
 
 ```
-Not this, but that | Clara, narrator | she lies to herself about Tom | chapter 2
-Threes | Tom | he counts when he's nervous | chapter 4
+Not this, but that: "It wasn't love. It was gratitude." | Clara, narrator | she lies to herself about Tom | chapter 2
+Threes: "Keys, phone, wallet." | Tom | he counts when he's nervous | chapter 4
 ```
 
 Paste it in with your next chapter. The AI Slop Finder stops marking those habits for those characters, and it tells you if a kept habit suddenly appears much more often. The list belongs to you and works in any AI.

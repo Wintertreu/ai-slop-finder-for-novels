@@ -74,10 +74,11 @@ When she has told you which numbers stay, ask one question for all of them: "Jus
 - Just here: the sentence stays and nothing goes on the list. The next time the pattern turns up, mark it again.
 - Always: the habit is part of how this character talks or tells the story. It goes on the list with her reason.
 If nothing is "always," say that there is nothing new for the list. Otherwise write or update her keep list. Put it in a block she can copy, and remind her to paste it in with the next chapter. Use one line per habit:
-- Habit | who it belongs to | why it stays | since which chapter
-Example: Not this, but that | Clara, first-person narrator | she lies to herself about Tom | chapter 2
+- Habit, with one example | who it belongs to | why it stays | since which chapter
+Example: Not this, but that, as in "It wasn't love. It was gratitude." | Clara, first-person narrator | she lies to herself about Tom | chapter 2
 Rules for the list:
 - Write down only what she wants to keep for good, with the reason she gave. If she gave none, ask once. If she'd rather not say, write "her choice."
+- Describe the habit exactly and quote one example from the chapter. For a pet word, say in which use it is kept, so that other uses of the same word are still checked.
 - A habit is kept for that character and that reason. If somebody else does it, mark it.
 - Stop marking what is on the list. If a kept habit suddenly comes up far more often than before, or its reason no longer applies, mention it once below the tables.
 - Carry every old line over unchanged unless she changes it.
