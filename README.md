@@ -99,6 +99,12 @@ Paste it in with your next chapter. The AI Slop Finder stops marking those habit
 
 With the skill, you don't have to paste the prompt every time. Download [`skill/ai-slop-finder-for-novels/SKILL.md`](skill/ai-slop-finder-for-novels/SKILL.md), put it in a folder named `ai-slop-finder-for-novels`, and add it under your Claude skills. Then ask for "a slop check" and add your chapter and your keep list.
 
+**In Grok Bot**
+
+If you have access to Grok Bot, [open the template](https://x.ai/bot/aO49_RVnLMjsefZtuBnZ5) and select **Add to Grok Bot** to install your own copy. Attach your text and tell the bot how you'd like to work.
+
+Use **Interactive Editing** to work through a chapter with the bot. For several chapters or a whole manuscript, choose **Manuscript Review**. The bot collects its questions as it reads so you can go through them afterwards.
+
 ## What it doesn't do
 
 - It doesn't tell you whether a text was written by AI.
