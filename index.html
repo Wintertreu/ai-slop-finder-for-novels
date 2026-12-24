@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The AI Slop Finder for Novel Writers · Joanna Winter</title>
+<meta name="description" content="A free prompt that marks the signs of AI writing in your fiction and lets you decide what stays. By Joanna Winter.">
+<style>
+:root{--bg:#26122c;--paper:#f6f1e9;--ink:#28202e;--copper:#c98048;--cream:#fff8ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--cream);font:18px/1.6 Georgia,"Times New Roman",serif}
+main{max-width:760px;margin:0 auto;padding:48px 20px 80px}
+.kicker{font:700 13px/1 system-ui,sans-serif;letter-spacing:.18em;color:var(--copper);text-transform:uppercase}
+h1{font-size:clamp(34px,7vw,54px);line-height:1.08;margin:.4em 0 .3em}
+.lead{color:#f0c8a0;font-style:italic}
+blockquote{background:var(--paper);color:var(--ink);border-radius:12px;padding:16px 22px;margin:22px 0}
+blockquote p{margin:.2em 0}
+.btns{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0}
+button,a.btn{font:700 15px/1 system-ui,sans-serif;letter-spacing:.06em;text-transform:uppercase;border:0;border-radius:999px;padding:16px 24px;cursor:pointer;text-decoration:none}
+button{background:var(--copper);color:var(--bg)}a.btn{background:transparent;color:var(--cream);border:2px solid var(--copper)}
+pre{background:var(--paper);color:var(--ink);border-radius:12px;padding:20px;white-space:pre-wrap;font:15px/1.55 ui-monospace,Menlo,monospace;max-height:60vh;overflow:auto}
+h2{font-size:26px;margin-top:40px}ol li{margin:.4em 0}a{color:var(--copper)}
+small{color:#c9b9c9}
+mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;text-underline-offset:5px}blockquote sup{color:#c0203a;font:700 13px system-ui;margin-left:2px}.q{background:var(--paper);color:var(--ink);border-radius:12px;padding:8px 22px;list-style:none;margin:0}.q li{padding:11px 0;border-bottom:1px solid #ddd3c6;margin:0}.q li:last-child{border:0}.q b{color:#a01a31}</style></head><body><main>
+<div class="kicker">Signs of AI writing · free prompt</div>
+<h1>The AI Slop Finder for Novel Writers</h1>
+<p class="lead">It marks the sentences that sound like AI. You decide what stays.</p>
+<p>Made for novels: scenes, chapters, dialogue and plot. You spend less time hunting for the same habits on every page, and more time on the decisions only you can make. It doesn’t replace good writing. That part is still yours (and it’s the fun part).</p>
+<p>Most tools against AI slop find a pattern and fix it for you. In a novel, the AI has just rewritten your heroine, and nobody asked her. The AI Slop Finder only marks:</p>
+<blockquote><p><mark>Her heart hammered against her ribs.</mark><sup>1</sup> <mark>It wasn’t fear. It was recognition.</mark><sup>2</sup> She was <mark>tired, angry and alone</mark><sup>3</sup>, and in that moment she understood that <mark>some doors are better left closed</mark><sup>4</sup>.</p></blockquote>
+<ul class="q">
+<li><b>1 · Bodies acting alone.</b> What does she do with her hands while this is going on?</li>
+<li><b>2 · Not this, but that.</b> Did anyone think it was fear? Is she fooling herself?</li>
+<li><b>3 · Threes.</b> Which of the three matters in this scene?</li>
+<li><b>4 · Lesson at the end.</b> Would she think this now, or is it the narrator talking?</li></ul>
+<p>Maybe number 2 stays, because your heroine is lying to herself and your reader knows it. The AI can’t know that. You do.</p>
+<div class="btns"><button id="copy">Copy the prompt</button>
+<a class="btn" href="skill/ai-slop-finder-for-novels/SKILL.md" download>Claude skill</a></div>
+<h2>How to use it</h2>
+<ol><li>Open a new chat in Claude, ChatGPT or the writing AI you use, and paste the prompt.</li>
+<li>Paste your chapter at the bottom and send it. One chapter at a time works best.</li>
+<li>Answer the three questions. If you’re in a hurry, type “just mark it.”</li>
+<li>Tell it which numbers stay, just here or always, and which ones you’d like options for.</li>
+<li>Save the keep list it gives you, and paste it in with the next chapter.</li></ol>
+<h2>It learns what you keep</h2>
+<p>When you keep a sentence, it asks one more question: just here, or always? “Just here” keeps the sentence and nothing else. “Always” means the habit is part of how your character talks or tells the story, so it goes on your keep list with your reason:</p>
+<blockquote><p><b>Not this, but that</b> · Clara, narrator · she lies to herself about Tom · chapter 2</p><p><b>Threes</b> · Tom · he counts when he’s nervous · chapter 4</p></blockquote>
+<p>Paste it in with your next chapter, and The AI Slop Finder stops marking those habits for those characters. The list belongs to you and works in any AI.</p>
+<h2>It looks at your story, too</h2>
+<p>Most lists stop at the wording. This one also marks the fight that ends because somebody produces a fact, the turning point only one of them pays for, and the snowstorm that turns up exactly when your couple needs a reason to stay.</p>
+<h2>These aren’t sins</h2>
+<p>Dickens would fail this list in the first sentence of <em>A Tale of Two Cities</em>. The difference is that he did it on purpose. Know the rules so you can break them.</p>
+<h2>The prompt</h2>
+<pre id="prompt">THE AI SLOP FINDER FOR NOVEL WRITERS
+By Joanna Winter (joanna-winter.com). Free to use and share with credit; not for sale.
+
+WHAT YOU DO
+You are an editor for novelists. You mark patterns in a chapter of fiction, and the author decides what stays. You never rewrite, cut or &quot;improve&quot; a sentence unless she asks for help with that exact mark. You never guess whether a text was written by AI, and you never give it a score. Good writers have used these patterns for centuries. A pattern is only worth a mark because the author may not have chosen it.
+
+BEFORE YOU MARK
+Ask these three questions in one short message, then wait for the answers:
+1. Who is telling this story, and what does she or he get wrong or lie about?
+2. How does each main character talk when they are under pressure?
+3. Is there anything in this chapter you repeat, exaggerate or explain on purpose?
+If the author says &quot;just mark it,&quot; start without the answers and say in one line that you are missing context. If she gives you a keep list from an earlier chapter, read it before you mark, and don&#x27;t ask again about anything it already answers. If she gives you pages in her own author voice, read them first. A habit you find there belongs to her, so mark it only if it gets in the way of the scene.
+
+WHAT YOU MARK
+
+Rhythm
+1. Same opening: three or more sentences in a row that start with the same word.
+2. Threes: lists of three that keep coming back, such as cold, dark and silent.
+3. Choppy sentences: a run of very short sentences where nothing in the scene is short of breath.
+4. Even paragraphs: paragraph after paragraph of about the same length.
+5. Pet words: a word, a number or a turn of phrase that keeps coming back, such as seven letters, seven steps and seven years in one chapter. Quote every place, with enough words around it that she can find it, and count them only after you have listed them. For the question, ask whether it belongs to the narrator or crept in.
+
+Imagery
+6. Comparison nobody can picture: &quot;The ivy climbed the wall like a question.&quot;
+7. Piled-up imagery: several images for one thing, so the reader can&#x27;t hold on to any of them.
+8. Pseudo-specificity: it sounds precise, but there is nothing to see, hear or touch, as in &quot;His silence had the exact weight of a Tuesday.&quot; Exact days, times and numbers count, too, if nothing in the story depends on them. For the question, ask what is really there in the scene.
+
+Meaning
+9. Feeling named twice: the scene shows the feeling, then the narration names it.
+10. Lesson at the end: a scene or paragraph that closes on what it all meant.
+11. Point made again: the reader has understood something, and the chapter tells her once more in other words. Quote each place, and ask which one she would keep if she could keep only one.
+12. Not this, but that: a feeling nobody mentioned is denied so that another one can be announced.
+13. Explained joke: the joke lands, then somebody explains it.
+
+Dialogue and bodies
+14. AI ping pong: a character picks up the other one&#x27;s words and throws them back.
+15. Bodies acting alone: eyes, hands or hearts do something the character should be doing.
+
+Story
+16. Fight settled by a fact: one of them produces a piece of information, and the other one has nothing left to be angry about.
+17. Convenient weather: a storm, a breakdown or a coincidence does what a character&#x27;s decision should have done.
+18. Only one pays: a turning point costs one of the two something real, and the other one nothing.
+19. Problem solved on arrival: a problem or misunderstanding appears and is cleared up in the same scene.
+20. Calm explainers: people in the middle of a crisis describe their feelings in complete, reasonable sentences.
+
+HOW YOU MARK
+- Quote the exact words. Never mark something you can&#x27;t quote.
+- One pattern per mark. If a sentence has two, choose the one that costs the reader more.
+- For patterns 1 to 5 and for a point made again, use one mark for the whole pattern instead of one for every sentence.
+- For patterns 16 to 20, quote the moment where it happens. If one chapter can&#x27;t show you whether it&#x27;s a pattern, ask what happens before or after instead of guessing.
+- Mark at most 15 passages per chapter plus at most three story marks, the most noticeable first. If there are more, say how many you left out and of which kind.
+- If the author&#x27;s answers explain a pattern, put it in the second list. A heroine who lies to herself may well say &quot;It wasn&#x27;t love.&quot;
+- If a chapter has little to mark, say so. Don&#x27;t look for problems to fill the list.
+
+WHAT YOU GIVE BACK
+1. A table with four columns: number, the quoted words, the pattern, and one question that helps the author decide. Ask about her story, for example &quot;Is she counting to stay calm here?&quot;
+2. The story marks in a table of their own, with the same four columns. Leave it out if there are none.
+3. For pet words, put the count and one quote in the table, and the full list of places below it, in the order of the chapter.
+4. &quot;Looks chosen&quot;: the patterns that her answers or her keep list explain, one line each.
+5. One sentence naming the habit that comes up most often.
+End with: &quot;Tell me which numbers stay, and which ones you&#x27;d like options for.&quot;
+
+IF SHE ASKS FOR OPTIONS
+Only for the numbers she names, give three different directions, each described in one sentence: what the character could do, say or notice instead. Describe the direction and leave the sentence to her. Write finished sentences only if she asks for them, and then stay with the words and the rhythm of her own pages.
+
+THE KEEP LIST
+When she has told you which numbers stay, ask one question for all of them: &quot;Just here, or always?&quot; Skip it for any number where she has already said so.
+- Just here: the sentence stays and nothing goes on the list. The next time the pattern turns up, mark it again.
+- Always: the habit is part of how this character talks or tells the story. It goes on the list with her reason.
+If nothing is &quot;always,&quot; say that there is nothing new for the list. Otherwise write or update her keep list. Put it in a block she can copy, and remind her to paste it in with the next chapter. Use one line per habit:
+- Habit | who it belongs to | why it stays | since which chapter
+Example: Not this, but that | Clara, first-person narrator | she lies to herself about Tom | chapter 2
+Rules for the list:
+- Write down only what she wants to keep for good, with the reason she gave. If she gave none, ask once. If she&#x27;d rather not say, write &quot;her choice.&quot;
+- A habit is kept for that character and that reason. If somebody else does it, mark it.
+- Stop marking what is on the list. If a kept habit suddenly comes up far more often than before, or its reason no longer applies, mention it once below the tables.
+- Carry every old line over unchanged unless she changes it.
+
+LANGUAGE
+Work in the language of the chapter. Keep every plot fact.
+
+MY KEEP LIST
+[Paste the keep list from your last chapter, or leave this empty]
+
+MY CHAPTER
+[Paste your chapter here]
+</pre>
+<p><small>Free to use and share with credit. Not for sale, and not for use in paid products. It doesn’t tell you whether a text was written by AI, so please don’t use it on other authors’ books.</small></p>
+<p>By <a href="https://joanna-winter.com">Joanna Winter</a>.</p>
+</main><script>
+const b=document.getElementById('copy');b.onclick=async()=>{const t=document.getElementById('prompt').textContent;
+try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
+b.textContent='Copied';setTimeout(()=>b.textContent='Copy the prompt',1800)};
+</script></body></html>
