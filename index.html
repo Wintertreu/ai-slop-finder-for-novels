@@ -21,15 +21,15 @@ mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;te
 <div class="kicker">Signs of AI writing · free prompt</div>
 <h1>The AI Slop Finder for Novel Writers</h1>
 <p class="lead">It marks the sentences that sound like AI. You decide what stays.</p>
-<p>Made for novels: scenes, chapters, dialogue and plot. You spend less time hunting for the same habits on every page, and more time on the decisions only you can make. It doesn’t replace good writing. That part is still yours (and it’s the fun part).</p>
-<p>Most tools against AI slop find a pattern and fix it for you. In a novel, the AI has just rewritten your heroine, and nobody asked her. The AI Slop Finder only marks:</p>
+<p>Made for novels: scenes, chapters, dialogue and plot. You spend less time hunting for the same habits on every page, and more time on the decisions. Nothing is rewritten unless you ask for it.</p>
+<p>Most tools against AI slop find a pattern and rewrite the sentence. In a novel, that can change a character or the author voice. The AI Slop Finder only marks:</p>
 <blockquote><p><mark>Her heart hammered against her ribs.</mark><sup>1</sup> <mark>It wasn’t fear. It was recognition.</mark><sup>2</sup> She was <mark>tired, angry and alone</mark><sup>3</sup>, and in that moment she understood that <mark>some doors are better left closed</mark><sup>4</sup>.</p></blockquote>
 <ul class="q">
 <li><b>1 · Bodies acting alone.</b> What does she do with her hands while this is going on?</li>
 <li><b>2 · Not this, but that.</b> Did anyone think it was fear? Is she fooling herself?</li>
 <li><b>3 · Threes.</b> Which of the three matters in this scene?</li>
 <li><b>4 · Lesson at the end.</b> Would she think this now, or is it the narrator talking?</li></ul>
-<p>Maybe number 2 stays, because your heroine is lying to herself and your reader knows it. The AI can’t know that. You do.</p>
+<p>Any of these can stay. If the heroine is lying to herself, for example, number 2 may be exactly right. The AI doesn’t know that, so the decision is yours.</p>
 <div class="btns"><button id="copy">Copy the prompt</button>
 <a class="btn" href="skill/ai-slop-finder-for-novels/SKILL.md" download>Claude skill</a></div>
 <h2>How to use it</h2>
@@ -43,9 +43,9 @@ mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;te
 <blockquote><p><b>Not this, but that</b> · Clara, narrator · she lies to herself about Tom · chapter 2</p><p><b>Threes</b> · Tom · he counts when he’s nervous · chapter 4</p></blockquote>
 <p>Paste it in with your next chapter, and The AI Slop Finder stops marking those habits for those characters. The list belongs to you and works in any AI.</p>
 <h2>It looks at your story, too</h2>
-<p>Most lists stop at the wording. This one also marks the fight that ends because somebody produces a fact, the turning point only one of them pays for, and the snowstorm that turns up exactly when your couple needs a reason to stay.</p>
-<h2>These aren’t sins</h2>
-<p>Dickens would fail this list in the first sentence of <em>A Tale of Two Cities</em>. The difference is that he did it on purpose. Know the rules so you can break them.</p>
+<p>It also marks patterns in the plot: a fight that ends because somebody produces a fact, a turning point that costs only one of the two something, or a storm that forces two characters to stay together when neither of them has decided to.</p>
+<h2>A mark isn’t a mistake</h2>
+<p>Writers use all of these patterns on purpose. The marks show you where to check whether you chose the pattern.</p>
 <h2>The prompt</h2>
 <pre id="prompt">THE AI SLOP FINDER FOR NOVEL WRITERS
 By Joanna Winter (joanna-winter.com). Free to use and share with credit; not for sale.
@@ -134,7 +134,7 @@ MY KEEP LIST
 MY CHAPTER
 [Paste your chapter here]
 </pre>
-<p><small>Free to use and share with credit. Not for sale, and not for use in paid products. It doesn’t tell you whether a text was written by AI, so please don’t use it on other authors’ books.</small></p>
+<p><small>Free to use and share with credit. Not for sale, and not for use in paid products. It doesn’t tell you whether a text was written by AI.</small></p>
 <p>By <a href="https://joanna-winter.com">Joanna Winter</a>.</p>
 </main><script>
 const b=document.getElementById('copy');b.onclick=async()=>{const t=document.getElementById('prompt').textContent;
