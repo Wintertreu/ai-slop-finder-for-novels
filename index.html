@@ -17,7 +17,15 @@ button{background:var(--copper);color:var(--bg)}a.btn{background:transparent;col
 pre{background:var(--paper);color:var(--ink);border-radius:12px;padding:20px;white-space:pre-wrap;font:15px/1.55 ui-monospace,Menlo,monospace;max-height:60vh;overflow:auto}
 h2{font-size:26px;margin-top:40px}ol li{margin:.4em 0}a{color:var(--copper)}
 small{color:#c9b9c9}
-mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;text-underline-offset:5px}blockquote sup{color:#c0203a;font:700 13px system-ui;margin-left:2px}h3{font-size:19px;color:var(--copper);margin:22px 0 4px}main>ul:not(.q){margin:0;padding-left:22px}main>ul:not(.q) li{margin:.25em 0}.q{background:var(--paper);color:var(--ink);border-radius:12px;padding:8px 22px;list-style:none;margin:0}.q li{padding:11px 0;border-bottom:1px solid #ddd3c6;margin:0}.q li:last-child{border:0}.q b{color:#a01a31}</style></head><body><main>
+mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;text-underline-offset:5px}blockquote sup{color:#c0203a;font:700 13px system-ui;margin-left:2px}h3{font-size:19px;color:var(--copper);margin:22px 0 4px}main>ul:not(.q){margin:0;padding-left:22px}main>ul:not(.q) li{margin:.25em 0}.q{background:var(--paper);color:var(--ink);border-radius:12px;padding:8px 22px;list-style:none;margin:0}.q li{padding:11px 0;border-bottom:1px solid #ddd3c6;margin:0}.q li:last-child{border:0}.q b{color:#a01a31}
+.actions{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.actions>*{display:flex;align-items:center;justify-content:center;text-align:center}
+@media(max-width:600px){.actions{grid-template-columns:1fr}}
+#chatgpt-dot{scroll-margin-top:24px}
+#dot-message{overflow-wrap:anywhere}
+#dot-status:empty{margin:0}
+#dot-status{color:var(--cream)}
+</style></head><body><main>
 <div class="kicker">Signs of AI writing · free prompt</div>
 <h1>The AI Slop Finder for Novel Writers</h1>
 <p class="lead">It marks the sentences that sound like AI. You decide what stays.</p>
@@ -31,9 +39,10 @@ mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;te
 <li><b>3 · Threes.</b> Which of the three matters in this scene?</li>
 <li><b>4 · Lesson at the end.</b> Would she think this now, or is it the narrator talking?</li></ul>
 <p>Any of these can stay. If the heroine is lying to herself, for example, number 2 may be exactly right. The AI doesn’t know that, so the decision is yours.</p>
-<div class="btns"><button id="copy">Copy the prompt</button>
+<div class="btns actions"><button id="copy">Copy the prompt</button>
 <a class="btn" href="skill/ai-slop-finder-for-novels/SKILL.md" download>Claude skill</a>
-<a class="btn" href="https://x.ai/bot/aO49_RVnLMjsefZtuBnZ5">Add to Grok Bot</a></div>
+<a class="btn" href="https://x.ai/bot/aO49_RVnLMjsefZtuBnZ5">Add to Grok Bot</a>
+<a class="btn" href="#chatgpt-dot">Use with ChatGPT dots</a></div>
 <h2>Why a novel needs its own prompt</h2>
 <p>In a novel, a repeated word or an exaggeration can belong to a character. A prompt for general writing may remove it like any other pattern. Some patterns also sit in the plot instead of the sentences, and a prompt for general writing isn’t made to look for them.</p>
 <h2>What it finds</h2>
@@ -49,6 +58,17 @@ mark{background:none;color:inherit;text-decoration:underline wavy #c0203a 2px;te
 <h2>Use it in Grok Bot</h2>
 <p>If you have access to Grok Bot, <a href="https://x.ai/bot/aO49_RVnLMjsefZtuBnZ5">open the template</a> and select <strong>Add to Grok Bot</strong> to install your own copy. Attach your text and tell the bot how you’d like to work.</p>
 <p>Use <strong>Interactive Editing</strong> to work through a chapter with the bot. For several chapters or a whole manuscript, choose <strong>Manuscript Review</strong>. The bot collects its questions as it reads so you can go through them afterwards.</p>
+<h2 id="chatgpt-dot">Use it with your ChatGPT dot</h2>
+<p>Copy this message and send it to <a href="https://chatgpt.com/dots" target="_blank" rel="noopener">your dot</a>.</p>
+<blockquote><p id="dot-message">Please read Joanna Winter’s AI Slop Finder instructions at https://wintertreu.github.io/ai-slop-finder-for-novels/ai-slop-finder-dot.txt and use them whenever I ask for a slop check. If you can’t open the link, ask me to attach the file. Please save the instructions for future reviews if you can, tell me whether you saved them and explain the two modes.</p></blockquote>
+<div class="btns"><button type="button" id="dot-copy">Copy setup message</button>
+<a class="btn" href="ai-slop-finder-dot.txt" download>Download instructions</a></div>
+<p id="dot-status" role="status"></p>
+<p>If your dot can’t open the link, download the instructions and attach the file to your message.</p>
+<p>When you’re ready, attach your text and choose a mode.</p>
+<ul><li>With <strong>Interactive Editing</strong>, you work through a scene or chapter together and decide which marks to keep.</li>
+<li>With <strong>Manuscript Review</strong>, your dot reads several chapters or the whole book and saves its questions for the report. You can go through them in your own time.</li></ul>
+<p>In both modes, your dot checks each quotation and its location, looks for explanations in the surrounding text and gives a total only when it has counted every occurrence. Your manuscript stays unchanged.</p>
 <h2>It gets better the longer you use it</h2>
 <p>An AI needs context to judge a sentence in a novel, and your keep list gives it that context: which habits belong to which character, and why. The list grows with every chapter, so fewer of your own choices get marked.</p>
 <p>When you keep a sentence, it asks one more question: just here, or always? “Just here” keeps the sentence and nothing else. “Always” means the habit is part of how your character talks or tells the story, so it goes on your keep list with your reason:</p>
@@ -152,4 +172,19 @@ MY CHAPTER
 const b=document.getElementById('copy');b.onclick=async()=>{const t=document.getElementById('prompt').textContent;
 try{await navigator.clipboard.writeText(t)}catch(e){const a=document.createElement('textarea');a.value=t;document.body.appendChild(a);a.select();document.execCommand('copy');a.remove()}
 b.textContent='Copied';setTimeout(()=>b.textContent='Copy the prompt',1800)};
+document.getElementById('dot-copy').addEventListener('click',async()=>{
+  const message=document.getElementById('dot-message');
+  const status=document.getElementById('dot-status');
+  try{
+    await navigator.clipboard.writeText(message.textContent);
+    status.textContent='The message is on your clipboard. Paste it into your chat with your dot.';
+  }catch(error){
+    const range=document.createRange();
+    range.selectNodeContents(message);
+    const selection=window.getSelection();
+    selection.removeAllRanges();
+    selection.addRange(range);
+    status.textContent='Your browser blocked copying. Please copy the selected message manually.';
+  }
+});
 </script></body></html>
