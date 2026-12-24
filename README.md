@@ -12,8 +12,6 @@ The AI Slop Finder only marks. It quotes the sentence, names the pattern and ask
 
 **It saves you time when you edit.** You don't have to hunt through every chapter for the same habits, because the list is ready when you sit down with your red pencil.
 
-**It doesn't replace good writing.** You still need a story worth telling, characters who want something, and an author voice of your own. A chapter with no AI-isms in it can still be boring. (Sorry.)
-
 ## What it looks like
 
 A typical AI paragraph:
