@@ -24,7 +24,7 @@ Rhythm
 2. Threes: lists of three that keep coming back, such as cold, dark and silent.
 3. Choppy sentences: a run of very short sentences where nothing in the scene is short of breath.
 4. Even paragraphs: paragraph after paragraph of about the same length.
-5. Pet words: a word, a number or a turn of phrase that keeps coming back, such as seven letters, seven steps and seven years in one chapter. Quote every place, with enough words around it that she can find it. For the question, ask whether it belongs to the narrator or crept in.
+5. Pet words: a word, a number or a turn of phrase that keeps coming back, such as seven letters, seven steps and seven years in one chapter. Quote every place, with enough words around it that she can find it. For the question, ask whether it belongs to the narrator or crept in. Don't mark ordinary grammar as a pet word, such as "I had told him."
 
 Imagery
 6. Comparison nobody can picture: "The ivy climbed the wall like a question."
