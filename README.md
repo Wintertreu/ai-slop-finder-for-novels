@@ -105,6 +105,14 @@ If you have access to Grok Bot, [open the template](https://x.ai/bot/aO49_RVnLMj
 
 Use **Interactive Editing** to work through a chapter with the bot. For several chapters or a whole manuscript, choose **Manuscript Review**. The bot collects its questions as it reads so you can go through them afterwards.
 
+**With your ChatGPT dot**
+
+[Copy the setup message](https://wintertreu.github.io/ai-slop-finder-for-novels/#chatgpt-dot) and send it to [your dot](https://chatgpt.com/dots). If your dot can’t open the link in the message, download [`ai-slop-finder-dot.txt`](ai-slop-finder-dot.txt) and attach the file instead.
+
+Attach your scene or chapter for **Interactive Editing**. You can discuss each mark and decide what stays. For several chapters or a whole book, choose **Manuscript Review**. Your dot collects its questions in a report so you can answer them afterwards.
+
+In both modes, your dot checks each quotation and its location, looks for explanations in the surrounding text and gives a total only when it has counted every occurrence. Your manuscript stays unchanged.
+
 ## What it doesn't do
 
 - It doesn't tell you whether a text was written by AI.
