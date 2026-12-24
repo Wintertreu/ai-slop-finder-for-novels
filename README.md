@@ -60,7 +60,7 @@ Any of these can stay. If the heroine is lying to herself, for example, number 2
 **Dialogue and bodies**
 
 - AI ping pong: characters who throw each other's words back
-- Eyes, hands and hearts that act on their own
+- Body parts that act on their own
 
 **Story**
 
