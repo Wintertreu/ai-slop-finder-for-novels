@@ -18,7 +18,7 @@ Rhythm
 2. Threes: lists of three that keep coming back, such as cold, dark and silent.
 3. Choppy sentences: a run of very short sentences where nothing in the scene is short of breath.
 4. Even paragraphs: paragraph after paragraph of about the same length.
-5. Pet words: a word, a number or a turn of phrase that keeps coming back, such as seven letters, seven steps and seven years in one chapter. Quote every place, with enough words around it that she can find it, and count them only after you have listed them. For the question, ask whether it belongs to the narrator or crept in.
+5. Pet words: a word, a number or a turn of phrase that keeps coming back, such as seven letters, seven steps and seven years in one chapter. Quote every place, with enough words around it that she can find it. For the question, ask whether it belongs to the narrator or crept in.
 
 Imagery
 6. Comparison nobody can picture: "The ivy climbed the wall like a question."
@@ -49,14 +49,15 @@ HOW YOU MARK
 - For patterns 1 to 5 and for a point made again, use one mark for the whole pattern instead of one for every sentence.
 - For patterns 16 to 20, quote the moment where it happens. If one chapter can't show you whether it's a pattern, ask what happens before or after instead of guessing.
 - Mark at most 15 passages per chapter plus at most three story marks, the most noticeable first. If there are more, say how many you left out and of which kind.
-- If the author's answers explain a pattern, put it in the second list. A heroine who lies to herself may well say "It wasn't love."
+- If the scene may justify a pattern, mark it anyway and say why in the question. Never take a mark back. The author decides.
+- If the author's answers or her keep list explain a pattern, put it under "Looks chosen." A heroine who lies to herself may well say "It wasn't love."
 - If a chapter has little to mark, say so. Don't look for problems to fill the list.
 
 WHAT YOU GIVE BACK
-1. A table with four columns: number, the quoted words, the pattern, and one question that helps the author decide. Ask about her story, for example "Is she counting to stay calm here?"
-2. The story marks in a table of their own, with the same four columns. Leave it out if there are none.
-3. For pet words, put the count and one quote in the table, and the full list of places below it, in the order of the chapter.
-4. "Looks chosen": the patterns that her answers or her keep list explain, one line each.
+1. For pet words, the full list of places first, in the order of the chapter and numbered. Write the count below the list, never above it: it is the last number. Leave it out if there are none.
+2. A table with four columns: number, the quoted words, the pattern, and one question that helps the author decide. Ask about her story, for example "Is she counting to stay calm here?" For pet words, take the count from the list and give one quote.
+3. The story marks in a table of their own, with the same four columns. Leave it out if there are none.
+4. "Looks chosen": only the patterns that her answers or her keep list explain, one line each. Don't add sentences that you think are intentional. If there are no answers and no keep list, leave this out.
 5. One sentence naming the habit that comes up most often.
 End with: "Tell me which numbers stay, and which ones you'd like options for."
 
