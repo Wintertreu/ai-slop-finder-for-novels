@@ -123,4 +123,4 @@ If your trouble is dialogue, try [The Anti-Ping-Pong Superprompt](https://github
 
 ## License
 
-Free to use and share. You may use the prompt and skill to create and edit your own writing, including work you publish commercially. You may share them for free if you credit Joanna Winter. You may not sell them or include them in a paid product, such as a plugin, bot, skill or prompt collection. See [LICENSE](LICENSE).
+Free to use and share. This covers the prompt, the Claude skill, the ChatGPT dot instructions and the Grok Bot template. You may use them to create and edit your own writing, including work you publish commercially. You may share them for free if you credit Joanna Winter. You may not sell them or include them in a paid product, such as a plugin, bot, skill or prompt collection. See [LICENSE](LICENSE).
